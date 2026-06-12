@@ -1,0 +1,17 @@
+{
+  "username": "nocturne",
+  "displayName": "nocturne",
+  "bio": ["digital ghost.", "building in the dark.", "always online."],
+  "avatar": "/avatar.png",
+  "location": "somewhere offline",
+  "accent": "#ffffff",
+  "badges": ["verified", "developer", "og"],
+  "links": [
+    { "id": "1", "label": "GitHub", "url": "https://github.com", "icon": "github" },
+    { "id": "2", "label": "Twitter", "url": "https://twitter.com", "icon": "twitter" },
+    { "id": "3", "label": "Discord", "url": "https://discord.com", "icon": "discord" }
+  ],
+  "music": { "enabled": true, "title": "Midnight", "artist": "Unknown", "url": "" },
+  "enterScreen": { "enabled": true, "text": "click to enter" },
+  "showViews": true
+}
